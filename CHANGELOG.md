@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `.github/CODEOWNERS`: `@josephkerkhof` gets a review request on every PR.
+- `.github/dependabot.yml`: every Tuesday, one PR for each ecosystem (Bun, GitHub Actions) with its minor and patch updates, and one grouped PR for each ecosystem's security fixes.
+
 ## [0.2.0] - 2026-10-28
 
 ### Changed
